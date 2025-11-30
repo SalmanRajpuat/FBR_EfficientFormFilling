@@ -1,10 +1,10 @@
 # FBR Tax Filing Portal (IRIS) - Enhanced CASA Prototype
 
-## 📋 Overview
+## Overview
 
 This prototype demonstrates an enhanced version of the Federal Board of Revenue (FBR) Online Portal (IRIS) for filing annual income tax returns in Pakistan. The design incorporates **CASA (Computer as a Social Actor)** principles to transform the rigid, intimidating tax filing system into a supportive, trustworthy, and user-friendly experience.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 The prototype addresses three critical CASA aspects that are lacking in the current FBR IRIS system:
 
@@ -20,7 +20,7 @@ The prototype addresses three critical CASA aspects that are lacking in the curr
 - **Problem:** Generic interface with no relationship-building or personalized help
 - **Solution:** Persistent avatar persona, security indicators, and personalized action checklists
 
-## 🌟 Key Features
+## Key Features
 
 ### Aitebaar - The Digital Tax Facilitator
 
@@ -53,7 +53,7 @@ After successful submission, users receive an **unsolicited favor** - a personal
 3. **Bonus Tips:** Personalized recommendations based on income sources
 4. **Mobile App Promotion:** Easy access to future filings
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 ict_tool/
@@ -64,7 +64,7 @@ ict_tool/
 └── README.md           # This documentation file
 ```
 
-## 🚀 How to Run the Prototype
+## How to Run the Prototype
 
 ### Option 1: Direct File Opening
 1. Navigate to `c:\Users\salma\Desktop\ict_tool\`
@@ -83,7 +83,7 @@ Then open: `http://localhost:8000`
 2. Right-click `index.html`
 3. Select "Open with Live Server"
 
-## 💡 CASA Implementation Details
+## CASA Implementation Details
 
 ### 1. Politeness (Social Rules)
 
@@ -146,7 +146,7 @@ and we appreciate the time and care you took to complete this crucial national d
 + Bonus tips for simplification
 ```
 
-## 🎨 Design Principles
+## Design Principles
 
 ### Color Scheme (Pakistani Branding)
 - **Primary Green:** `#1a472a` (FBR official color)
@@ -165,7 +165,7 @@ and we appreciate the time and care you took to complete this crucial national d
 - **Responsive Design:** Works on desktop, tablet, and mobile
 - **Accessibility:** High contrast, clear labels, keyboard navigation
 
-## 📊 User Pain Points Addressed
+## User Pain Points Addressed
 
 | Pain Point | Current System | Enhanced Prototype |
 |------------|----------------|-------------------|
@@ -175,7 +175,7 @@ and we appreciate the time and care you took to complete this crucial national d
 | **Transactional** | No relationship building | Personalized checklist as a "favor" |
 | **Isolation** | User feels alone with complex forms | Aitebaar provides constant companionship |
 
-## 🔍 Testing the Prototype
+## Testing the Prototype
 
 ### Test Case 1: Error Validation (Politeness)
 1. Leave CNIC field empty
@@ -195,7 +195,7 @@ and we appreciate the time and care you took to complete this crucial national d
 2. Click "Review & Submit"
 3. **Expected:** Success page with personalized checklist appears
 
-## 📈 Credibility Enhancements
+## Credibility Enhancements
 
 ### Trust Indicators
 - ✅ 256-bit Encryption badge
@@ -215,7 +215,7 @@ and we appreciate the time and care you took to complete this crucial national d
 - Date/time stamps
 - PDF download capability
 
-## 🌍 Cultural Considerations (Pakistan)
+## Cultural Considerations (Pakistan)
 
 1. **Language:** Bilingual interface (English + Urdu script)
 2. **Greetings:** Islamic greetings ("Assalam-o-Alaikum", "Shukriya")
@@ -223,7 +223,7 @@ and we appreciate the time and care you took to complete this crucial national d
 4. **Agent Culture:** Acknowledges that users often hire agents due to complexity
 5. **Phone Support:** Prominent helpline display (051-111-772-772 format)
 
-## 🎯 Success Metrics (If Implemented)
+## Success Metrics (If Implemented)
 
 If this prototype were deployed, success could be measured by:
 
@@ -233,7 +233,7 @@ If this prototype were deployed, success could be measured by:
 4. **User Satisfaction:** Survey responses about feeling "supported" vs "intimidated"
 5. **Return Usage:** Users returning for next year's filing (relationship built)
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 1. **AI Chatbot:** Real-time conversational help from Aitebaar
 2. **Voice Assistant:** Urdu/English voice guidance for low-literacy users
@@ -242,7 +242,7 @@ If this prototype were deployed, success could be measured by:
 5. **Tax Calculator:** Real-time calculation of owed/refund amount
 6. **Social Proof:** "10,000 returns filed today" for credibility
 
-## 👥 Target Audience
+## Target Audience
 
 **Primary:** Salaried individuals in Pakistan filing annual income tax returns
 - First-time filers (intimidated by process)
@@ -250,7 +250,7 @@ If this prototype were deployed, success could be measured by:
 - Users with limited technical literacy
 - Anyone who currently relies on tax agents
 
-## 📚 CASA Theory References
+## CASA Theory References
 
 This prototype is based on research in Human-Computer Interaction (HCI):
 
@@ -264,18 +264,18 @@ This prototype is based on research in Human-Computer Interaction (HCI):
 3. **Reciprocity:** Providing favors builds trust and loyalty
 4. **Consistency:** Persistent persona enhances credibility
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **HTML5:** Semantic structure, accessibility features
 - **CSS3:** Modern styling, animations, responsive grid
 - **Vanilla JavaScript:** No dependencies, lightweight, fast
 - **SVG:** Scalable vector graphics for icons/avatar
 
-## 📄 License
+## License
 
 This is an educational prototype created for academic purposes to demonstrate CASA principles in ICT design.
 
-## 📞 Contact & Support
+## Contact & Support
 
 For questions about this prototype:
 - **Email:** [Your academic email]
@@ -284,7 +284,7 @@ For questions about this prototype:
 
 ---
 
-## 🎓 Academic Context
+## Academic Context
 
 This prototype demonstrates how **CASA (Computer as a Social Actor)** theory can be applied to transform a feared government portal into a supportive digital companion. By treating the computer as a social actor with personality, expertise, and empathy, we can significantly improve user experience in high-stakes, stressful interactions like tax filing.
 
